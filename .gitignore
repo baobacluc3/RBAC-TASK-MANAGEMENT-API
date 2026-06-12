@@ -1,0 +1,62 @@
+node_modules
+# Keep environment variables out of version control
+.env
+
+/src/generated/prisma
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Log files
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# NestJS build output (Crucial!)
+dist/
+build/
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# TypeScript
+# Only ignore tsconfig if it's a specific build backup, but do NOT ignore your main tsconfig.json
+.tscache/
+
+# Optional npm cache directory
+.npm
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Environment Variables (Crucial for security!)
+.env
+.env.development
+.env.test
+.env.production
+.env.local
+
+# Database (Crucial for SQLite!)
+dev.db
+dev.db-journal
+
+# Prisma Generated Client
+/src/generated/prisma/
